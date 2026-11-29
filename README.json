@@ -18,10 +18,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-26T17:11:03Z",
-                "open_issues": 1610,
+                "open_issues": 1627,
                 "owner": "react",
                 "repo": "react",
-                "stars": 252853,
+                "stars": 252881,
                 "topics": [
                   "declarative",
                   "frontend",
@@ -49,7 +49,7 @@
                 "open_issues": 641,
                 "owner": "vuejs",
                 "repo": "vue",
-                "stars": 212493,
+                "stars": 212514,
                 "topics": [
                   "framework",
                   "frontend",
@@ -72,10 +72,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-25T18:43:02Z",
-                "open_issues": 976,
+                "open_issues": 978,
                 "owner": "angular",
                 "repo": "angular",
-                "stars": 101520,
+                "stars": 101538,
                 "topics": [
                   "angular",
                   "javascript",
@@ -111,7 +111,7 @@
                 "open_issues": 461,
                 "owner": "angular",
                 "repo": "angular.js",
-                "stars": 58417,
+                "stars": 58416,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -149,11 +149,11 @@
                 "id": 1801829,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T07:23:01Z",
+                "last_commit": "2026-11-28T07:21:47Z",
                 "open_issues": 293,
                 "owner": "emberjs",
                 "repo": "ember.js",
-                "stars": 22568,
+                "stars": 22567,
                 "topics": [
                   "ember",
                   "hacktoberfest",
@@ -182,11 +182,11 @@
                 "id": 74293321,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:15:31Z",
-                "open_issues": 1069,
+                "last_commit": "2026-11-29T02:24:44Z",
+                "open_issues": 1072,
                 "owner": "sveltejs",
                 "repo": "svelte",
-                "stars": 89856,
+                "stars": 89891,
                 "topics": [
                   "compiler",
                   "template",
@@ -208,10 +208,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-20T20:13:14Z",
-                "open_issues": 329,
+                "open_issues": 330,
                 "owner": "bigskysoftware",
                 "repo": "htmx",
-                "stars": 49664,
+                "stars": 49665,
                 "topics": [
                   "hateoas",
                   "html",
@@ -235,11 +235,11 @@
                 "id": 42283287,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:15:18Z",
-                "open_issues": 43,
+                "last_commit": "2026-11-28T05:34:30Z",
+                "open_issues": 45,
                 "owner": "preactjs",
                 "repo": "preact",
-                "stars": 39023,
+                "stars": 39030,
                 "topics": [
                   "components",
                   "dom",
@@ -254,8 +254,8 @@
             },
             {
               "node_type": "item",
-              "title": "Polymer - Build modern apps using web components.",
-              "description": "Polymer/polymer",
+              "title": "Polymer",
+              "description": "Build modern apps using web components.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -268,7 +268,7 @@
                 "open_issues": 86,
                 "owner": "Polymer",
                 "repo": "polymer",
-                "stars": 21997,
+                "stars": 21996,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -289,7 +289,7 @@
                 "open_issues": 36,
                 "owner": "infernojs",
                 "repo": "inferno",
-                "stars": 16457,
+                "stars": 16456,
                 "topics": [
                   "inferno",
                   "inferno-component",
@@ -401,7 +401,7 @@
                 "open_issues": 40,
                 "owner": "vanjs-org",
                 "repo": "van",
-                "stars": 4466,
+                "stars": 4465,
                 "topics": [
                   "data-binding",
                   "dom",
@@ -454,8 +454,8 @@
             },
             {
               "node_type": "item",
-              "title": "Elm - Server and client code for the Elm website.",
-              "description": "elm/core",
+              "title": "Elm",
+              "description": "Server and client code for the Elm website.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -558,7 +558,7 @@
                 "open_issues": 15,
                 "owner": "hyperapp",
                 "repo": "hyperapp",
-                "stars": 19186,
+                "stars": 19185,
                 "topics": [
                   "framework",
                   "javascript",
@@ -584,7 +584,7 @@
                 "open_issues": 2,
                 "owner": "aidenybai",
                 "repo": "million",
-                "stars": 17662,
+                "stars": 17659,
                 "topics": [
                   "best-practices",
                   "blockdom",
@@ -713,7 +713,7 @@
                 "open_issues": 20,
                 "owner": "marko-js",
                 "repo": "marko",
-                "stars": 14477,
+                "stars": 14478,
                 "topics": [
                   "client-side-rendering",
                   "dom",
@@ -741,7 +741,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-22T21:48:31Z",
-                "open_issues": 52,
+                "open_issues": 53,
                 "owner": "hotwired",
                 "repo": "stimulus",
                 "stars": 13101,
@@ -751,8 +751,8 @@
             },
             {
               "node_type": "item",
-              "title": "Knockout - Knockout makes it easier to create rich, responsive UIs with JavaScript.",
-              "description": "knockout/knockout",
+              "title": "Knockout",
+              "description": "Knockout makes it easier to create rich, responsive UIs with JavaScript.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -806,8 +806,8 @@
             },
             {
               "node_type": "item",
-              "title": "Choo - sturdy 4kb frontend framework.",
-              "description": "choojs/choo",
+              "title": "Choo",
+              "description": "sturdy 4kb frontend framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -836,8 +836,8 @@
             },
             {
               "node_type": "item",
-              "title": "Moon - A minimal, blazing fast UI library.",
-              "description": "kbrsh/moon",
+              "title": "Moon",
+              "description": "A minimal, blazing fast UI library.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -883,8 +883,8 @@
             },
             {
               "node_type": "item",
-              "title": "avalon - An elegant efficient express mvvm framework.",
-              "description": "RubyLouvre/avalon",
+              "title": "avalon",
+              "description": "An elegant efficient express mvvm framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -904,8 +904,8 @@
             },
             {
               "node_type": "item",
-              "title": "Nerv - A blazing fast React alternative, compatible with IE8 and React 16.",
-              "description": "NervJS/nerv",
+              "title": "Nerv",
+              "description": "A blazing fast React alternative, compatible with IE8 and React 16.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -996,8 +996,8 @@
             },
             {
               "node_type": "item",
-              "title": "RE:DOM - Tiny (2 KB) turboboosted JavaScript library for creating user interfaces.",
-              "description": "redom/redom",
+              "title": "RE:DOM",
+              "description": "Tiny (2 KB) turboboosted JavaScript library for creating user interfaces.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1024,8 +1024,8 @@
             },
             {
               "node_type": "item",
-              "title": "RE:DOM - Tiny (2 KB) turboboosted JavaScript library for creating user interfaces.",
-              "description": "redom/redom",
+              "title": "RE:DOM",
+              "description": "Tiny (2 KB) turboboosted JavaScript library for creating user interfaces.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1084,8 +1084,8 @@
             },
             {
               "node_type": "item",
-              "title": "react-lite - an implementation of React that optimizes for small script size.",
-              "description": "Lucifier129/react-lite",
+              "title": "react-lite",
+              "description": "an implementation of React that optimizes for small script size.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1135,8 +1135,8 @@
             },
             {
               "node_type": "item",
-              "title": "Superfine - Absolutely minimal view layer for building web interfaces.",
-              "description": "jorgebucaran/superfine",
+              "title": "Superfine",
+              "description": "Absolutely minimal view layer for building web interfaces.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1171,8 +1171,8 @@
                 "id": 49143428,
                 "language": "Scala",
                 "license": "MIT",
-                "last_commit": "2026-11-27T01:18:59Z",
-                "open_issues": 47,
+                "last_commit": "2026-11-29T00:09:07Z",
+                "open_issues": 48,
                 "owner": "ThoughtWorksInc",
                 "repo": "Binding.scala",
                 "stars": 1573,
@@ -1195,8 +1195,8 @@
             },
             {
               "node_type": "item",
-              "title": "DoneJS - Is the easiest way to get a high-performance, real-time, web and mobile application done!",
-              "description": "donejs/donejs",
+              "title": "DoneJS",
+              "description": "Is the easiest way to get a high-performance, real-time, web and mobile application done!",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1314,8 +1314,8 @@
             },
             {
               "node_type": "item",
-              "title": "DYO - a library for building user interfaces.",
-              "description": "dyo/dyo",
+              "title": "DYO",
+              "description": "a library for building user interfaces.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1349,7 +1349,7 @@
                 "id": 73617628,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:00:08Z",
+                "last_commit": "2026-11-29T02:05:20Z",
                 "open_issues": 10,
                 "owner": "localvoid",
                 "repo": "ivi",
@@ -1424,8 +1424,8 @@
             },
             {
               "node_type": "item",
-              "title": "esx - Like JSX, but native and fast.",
-              "description": "esxjs/esx",
+              "title": "esx",
+              "description": "Like JSX, but native and fast.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1445,8 +1445,8 @@
             },
             {
               "node_type": "item",
-              "title": "Surplus - High performance JSX web views for S.js applications.",
-              "description": "adamhaile/surplus",
+              "title": "Surplus",
+              "description": "High performance JSX web views for S.js applications.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1494,8 +1494,8 @@
             },
             {
               "node_type": "item",
-              "title": "Pux - Build type-safe web apps with PureScript.",
-              "description": "alexmingoia/purescript-pux",
+              "title": "Pux",
+              "description": "Build type-safe web apps with PureScript.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1521,8 +1521,8 @@
             },
             {
               "node_type": "item",
-              "title": "Etch - Builds components using a simple and explicit API around virtual-dom.",
-              "description": "atom/etch",
+              "title": "Etch",
+              "description": "Builds components using a simple and explicit API around virtual-dom.",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -1546,8 +1546,8 @@
             },
             {
               "node_type": "item",
-              "title": "Simulacra.js - Data-binding function for the DOM.",
-              "description": "gr0uch/simulacra",
+              "title": "Simulacra.js",
+              "description": "Data-binding function for the DOM.",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -1571,8 +1571,8 @@
             },
             {
               "node_type": "item",
-              "title": "petit-dom - minimalist virtual dom library.",
-              "description": "yelouafi/petit-dom",
+              "title": "petit-dom",
+              "description": "minimalist virtual dom library.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1623,8 +1623,8 @@
             },
             {
               "node_type": "item",
-              "title": "NX - A modular front-end framework - inspired by the server-side and Web Components.",
-              "description": "nx-js/framework",
+              "title": "NX",
+              "description": "A modular front-end framework - inspired by the server-side and Web Components.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1651,8 +1651,8 @@
             },
             {
               "node_type": "item",
-              "title": "Vidom - Library to build UI based on virtual DOM.",
-              "description": "dfilatov/vidom",
+              "title": "Vidom",
+              "description": "Library to build UI based on virtual DOM.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1705,8 +1705,8 @@
             },
             {
               "node_type": "item",
-              "title": "Reflex - Functional reactive UI library.",
-              "description": "mozilla/reflex",
+              "title": "Reflex",
+              "description": "Functional reactive UI library.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1726,8 +1726,8 @@
             },
             {
               "node_type": "item",
-              "title": "Thermite - A simple PureScript wrapper for React.",
-              "description": "paf31/purescript-thermite",
+              "title": "Thermite",
+              "description": "A simple PureScript wrapper for React.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1747,8 +1747,8 @@
             },
             {
               "node_type": "item",
-              "title": "Dojo - meta information for the project.",
-              "description": "dojo/meta",
+              "title": "Dojo",
+              "description": "meta information for the project.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1768,8 +1768,8 @@
             },
             {
               "node_type": "item",
-              "title": "Maka.js - An inheritable and strong logic template front-end mvvm framework.",
-              "description": "makajs/maka",
+              "title": "Maka.js",
+              "description": "An inheritable and strong logic template front-end mvvm framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1853,8 +1853,8 @@
             },
             {
               "node_type": "item",
-              "title": "Hyperdom - A fast, feature rich and simple framework for building dynamic browser applications.",
-              "description": "featurist/hyperdom",
+              "title": "Hyperdom",
+              "description": "A fast, feature rich and simple framework for building dynamic browser applications.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1881,8 +1881,8 @@
             },
             {
               "node_type": "item",
-              "title": "Intact - An inheritable and strong logic template front-end mvvm framework.",
-              "description": "Javey/Intact",
+              "title": "Intact",
+              "description": "An inheritable and strong logic template front-end mvvm framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1926,8 +1926,8 @@
             },
             {
               "node_type": "item",
-              "title": "Gruu - JavaScript library for creating dynamic content.",
-              "description": "MarekLabuz/gruu",
+              "title": "Gruu",
+              "description": "JavaScript library for creating dynamic content.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1947,8 +1947,8 @@
             },
             {
               "node_type": "item",
-              "title": "rxdomh - Create DOM element and bind observables on it.",
-              "description": "xialvjun/rx-domh",
+              "title": "rxdomh",
+              "description": "Create DOM element and bind observables on it.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1993,7 +1993,7 @@
                 "open_issues": 2,
                 "owner": "pmndrs",
                 "repo": "zustand",
-                "stars": 59031,
+                "stars": 59058,
                 "topics": [
                   "hacktoberfest",
                   "hooks",
@@ -2045,11 +2045,11 @@
                 "id": 286867459,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T01:37:58Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-29T01:07:38Z",
+                "open_issues": 2,
                 "owner": "pmndrs",
                 "repo": "jotai",
-                "stars": 21363,
+                "stars": 21366,
                 "topics": [
                   "atomic",
                   "hacktoberfest",
@@ -2076,7 +2076,7 @@
                 "open_issues": 320,
                 "owner": "facebookexperimental",
                 "repo": "Recoil",
-                "stars": 19392,
+                "stars": 19393,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -2093,11 +2093,11 @@
                 "id": 123732482,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T04:51:11Z",
-                "open_issues": 249,
+                "last_commit": "2026-11-28T20:04:18Z",
+                "open_issues": 243,
                 "owner": "reduxjs",
                 "repo": "redux-toolkit",
-                "stars": 11250,
+                "stars": 11251,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -2195,8 +2195,8 @@
             },
             {
               "node_type": "item",
-              "title": "unstated-next - 200 bytes to never think about React state management libraries ever again.",
-              "description": "jamiebuilds/unstated-next",
+              "title": "unstated-next",
+              "description": "200 bytes to never think about React state management libraries ever again.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2221,8 +2221,8 @@
             },
             {
               "node_type": "item",
-              "title": "Constate - React Context + State.",
-              "description": "diegohaz/constate",
+              "title": "Constate",
+              "description": "React Context + State.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2231,8 +2231,8 @@
                 "id": 127461319,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T03:07:57Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-29T01:59:15Z",
+                "open_issues": 6,
                 "owner": "diegohaz",
                 "repo": "constate",
                 "stars": 4004,
@@ -2252,8 +2252,8 @@
             },
             {
               "node_type": "item",
-              "title": "Unistore - 350b/650b state container with component actions for Preact & React.",
-              "description": "developit/unistore",
+              "title": "Unistore",
+              "description": "350b/650b state container with component actions for Preact & React.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2280,8 +2280,8 @@
             },
             {
               "node_type": "item",
-              "title": "React Easy State - Simple React state management. Made with ❤️ and ES6 Proxies.",
-              "description": "RisingStack/react-easy-state",
+              "title": "React Easy State",
+              "description": "Simple React state management. Made with ❤️ and ES6 Proxies.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2364,8 +2364,8 @@
             },
             {
               "node_type": "item",
-              "title": "react-hooks-global-state - Simple global state for React with Hooks API without Context API.",
-              "description": "dai-shi/react-hooks-global-state",
+              "title": "react-hooks-global-state",
+              "description": "Simple global state for React with Hooks API without Context API.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2439,10 +2439,10 @@
             "language": "Dart",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-28T00:53:00Z",
-            "open_issues": 13675,
+            "open_issues": 13692,
             "owner": "flutter",
             "repo": "flutter",
-            "stars": 181378,
+            "stars": 181409,
             "topics": [
               "android",
               "app-framework",
@@ -2479,11 +2479,11 @@
             "id": 29028775,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:17:57Z",
-            "open_issues": 1486,
+            "last_commit": "2026-11-28T06:30:35Z",
+            "open_issues": 1507,
             "owner": "react",
             "repo": "react-native",
-            "stars": 127011,
+            "stars": 127022,
             "topics": [
               "android",
               "app-framework",
@@ -2513,7 +2513,7 @@
             "open_issues": 65,
             "owner": "alibaba",
             "repo": "weex",
-            "stars": 18498,
+            "stars": 18497,
             "topics": [
               "android",
               "ios",
@@ -2537,11 +2537,11 @@
             "id": 942497635,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T17:22:33Z",
-            "open_issues": 1424,
+            "last_commit": "2026-11-29T02:53:33Z",
+            "open_issues": 1422,
             "owner": "lynx-family",
             "repo": "lynx",
-            "stars": 15284,
+            "stars": 15283,
             "topics": [
               "cross-platform",
               "lynx",
@@ -2595,7 +2595,7 @@
             "open_issues": 12,
             "owner": "Kotlin",
             "repo": "KMP-App-Template",
-            "stars": 702,
+            "stars": 703,
             "topics": [
               "android",
               "compose-multiplatform",
@@ -2618,11 +2618,11 @@
             "id": 1391318647,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:24:47Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-29T00:47:01Z",
+            "open_issues": 21,
             "owner": "ng-native",
             "repo": "ng-native",
-            "stars": 654,
+            "stars": 655,
             "topics": [
               "android",
               "angular",
@@ -2656,11 +2656,11 @@
             "id": 140687430,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T03:21:55Z",
+            "last_commit": "2026-11-28T21:00:50Z",
             "open_issues": 722,
             "owner": "dcloudio",
             "repo": "uni-app",
-            "stars": 41704,
+            "stars": 41705,
             "topics": [
               "android",
               "cross-platform",
@@ -2690,8 +2690,8 @@
             "id": 128624453,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T13:50:44Z",
-            "open_issues": 1579,
+            "last_commit": "2026-11-28T14:58:21Z",
+            "open_issues": 1588,
             "owner": "NervJS",
             "repo": "taro",
             "stars": 37765,
@@ -2717,8 +2717,8 @@
         },
         {
           "node_type": "item",
-          "title": "wepy - 小程序组件化开发框架",
-          "description": "Tencent/wepy",
+          "title": "wepy",
+          "description": "小程序组件化开发框架",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -2741,8 +2741,8 @@
         },
         {
           "node_type": "item",
-          "title": "mpvue - 基于 Vue.js 的小程序开发框架，从底层支持 Vue.js 语法和构建工具体系。",
-          "description": "Meituan-Dianping/mpvue",
+          "title": "mpvue",
+          "description": "基于 Vue.js 的小程序开发框架，从底层支持 Vue.js 语法和构建工具体系。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2755,7 +2755,7 @@
             "open_issues": 465,
             "owner": "Meituan-Dianping",
             "repo": "mpvue",
-            "stars": 20203,
+            "stars": 20202,
             "topics": [
               "mini",
               "mpvue",
@@ -2768,8 +2768,8 @@
         },
         {
           "node_type": "item",
-          "title": "Chameleon - 一套代码运行多端，一端所见即多端所见",
-          "description": "didi/chameleon",
+          "title": "Chameleon",
+          "description": "一套代码运行多端，一端所见即多端所见",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -2798,8 +2798,8 @@
         },
         {
           "node_type": "item",
-          "title": "Remax - 将 React 运行在小程序环境中，让你可以使用完整的 React 进行开发",
-          "description": "remaxjs/remax",
+          "title": "Remax",
+          "description": "将 React 运行在小程序环境中，让你可以使用完整的 React 进行开发",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -2812,7 +2812,7 @@
             "open_issues": 143,
             "owner": "remaxjs",
             "repo": "remax",
-            "stars": 4542,
+            "stars": 4541,
             "topics": [
               "alipay-mini-program",
               "mini-program",
@@ -2858,8 +2858,8 @@
         },
         {
           "node_type": "item",
-          "title": "Antmove - 编译型跨端解决方案，基于支付宝/微信小程序，轻松地转换成其它平台的小程序。",
-          "description": "ant-move/Antmove",
+          "title": "Antmove",
+          "description": "编译型跨端解决方案，基于支付宝/微信小程序，轻松地转换成其它平台的小程序。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2872,7 +2872,7 @@
             "open_issues": 27,
             "owner": "ant-move",
             "repo": "Antmove",
-            "stars": 1323,
+            "stars": 1322,
             "topics": [
               "alipay-miniapp",
               "baidu-miniprogram",
@@ -2889,8 +2889,8 @@
         },
         {
           "node_type": "item",
-          "title": "alita - 把 React Native 代码转换成微信小程序代码的转换引擎工具。",
-          "description": "skyFi/weapp-native",
+          "title": "alita",
+          "description": "把 React Native 代码转换成微信小程序代码的转换引擎工具。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2916,8 +2916,8 @@
         },
         {
           "node_type": "item",
-          "title": "weapp-native - 像 React 组件开发一样来开发微信小程序，开发微信小程序框架。",
-          "description": "skyFi/weapp-native",
+          "title": "weapp-native",
+          "description": "像 React 组件开发一样来开发微信小程序，开发微信小程序框架。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2943,8 +2943,8 @@
         },
         {
           "node_type": "item",
-          "title": "Anna Remax UI - 一款基于 Remax 框架开发的小程序 UI 组件库。",
-          "description": "AnnaSearl/anna-remax-ui",
+          "title": "Anna Remax UI",
+          "description": "一款基于 Remax 框架开发的小程序 UI 组件库。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2980,11 +2980,11 @@
             "id": 9384267,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:45:59Z",
-            "open_issues": 804,
+            "last_commit": "2026-11-29T03:35:30Z",
+            "open_issues": 814,
             "owner": "electron",
             "repo": "electron",
-            "stars": 124153,
+            "stars": 124184,
             "topics": [
               "c-plus-plus",
               "chrome",
@@ -3011,11 +3011,11 @@
             "id": 196701619,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T03:48:28Z",
+            "last_commit": "2026-11-28T16:11:42Z",
             "open_issues": 1476,
             "owner": "tauri-apps",
             "repo": "tauri",
-            "stars": 113200,
+            "stars": 113235,
             "topics": [
               "app-framework",
               "cross-platform",
@@ -3042,11 +3042,11 @@
             "id": 814684486,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T21:48:08Z",
-            "open_issues": 46,
+            "last_commit": "2026-11-29T01:33:39Z",
+            "open_issues": 38,
             "owner": "longbridge",
             "repo": "gpui-kit",
-            "stars": 21504,
+            "stars": 21565,
             "topics": [
               "desktop-application",
               "gpui",
@@ -3072,7 +3072,7 @@
             "open_issues": 780,
             "owner": "microsoft",
             "repo": "react-native-windows",
-            "stars": 17387,
+            "stars": 17386,
             "topics": [
               "dotnet",
               "react",
@@ -3095,11 +3095,11 @@
             "id": 1389416650,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T04:38:34Z",
-            "open_issues": 190,
+            "last_commit": "2026-11-29T03:26:18Z",
+            "open_issues": 199,
             "owner": "egoist",
             "repo": "mygo",
-            "stars": 7072,
+            "stars": 7120,
             "topics": []
           },
           "first_seen": "2026-10-06T03:18:27.512Z"
@@ -3116,11 +3116,11 @@
             "id": 26908699,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-26T20:44:14Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-29T00:59:28Z",
+            "open_issues": 13,
             "owner": "r0x0r",
             "repo": "pywebview",
-            "stars": 6183,
+            "stars": 6184,
             "topics": [
               "cef",
               "cocoa",
@@ -3154,7 +3154,7 @@
             "open_issues": 155,
             "owner": "microsoft",
             "repo": "react-native-macos",
-            "stars": 4403,
+            "stars": 4404,
             "topics": []
           },
           "first_seen": "2026-10-06T03:18:27.512Z"
@@ -3171,11 +3171,11 @@
             "id": 1145201169,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-01T10:16:29Z",
-            "open_issues": 66,
+            "last_commit": "2026-11-28T11:04:26Z",
+            "open_issues": 56,
             "owner": "remorses",
             "repo": "gpuix",
-            "stars": 3004,
+            "stars": 3017,
             "topics": [
               "gpui",
               "react",
@@ -3230,7 +3230,7 @@
                 "open_issues": 1053,
                 "owner": "ampproject",
                 "repo": "amphtml",
-                "stars": 14907,
+                "stars": 14908,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -3251,7 +3251,7 @@
                 "open_issues": 105,
                 "owner": "shoelace-style",
                 "repo": "shoelace",
-                "stars": 13815,
+                "stars": 13814,
                 "topics": [
                   "css",
                   "designsystem",
@@ -3280,7 +3280,7 @@
                 "open_issues": 196,
                 "owner": "material-components",
                 "repo": "material-web",
-                "stars": 11486,
+                "stars": 11487,
                 "topics": [
                   "component-",
                   "design-system",
@@ -3380,7 +3380,7 @@
                 "open_issues": 2,
                 "owner": "vmware-archive",
                 "repo": "clarity",
-                "stars": 6380,
+                "stars": 6379,
                 "topics": [
                   "accessibility",
                   "accessible-components",
@@ -3415,8 +3415,8 @@
                 "id": 180852834,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:16:55Z",
-                "open_issues": 148,
+                "last_commit": "2026-11-28T13:18:39Z",
+                "open_issues": 147,
                 "owner": "ing-bank",
                 "repo": "lion",
                 "stars": 1979,
@@ -3444,7 +3444,7 @@
                 "id": 167405382,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:18:49Z",
+                "last_commit": "2026-11-29T00:22:46Z",
                 "open_issues": 225,
                 "owner": "UI5",
                 "repo": "webcomponents",
@@ -3564,10 +3564,10 @@
                 "language": "TypeScript",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-05T20:00:37Z",
-                "open_issues": 751,
+                "open_issues": 753,
                 "owner": "lit",
                 "repo": "lit",
-                "stars": 21900,
+                "stars": 21899,
                 "topics": [
                   "html-templates",
                   "lit",
@@ -3590,7 +3590,7 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T02:12:59Z",
-                "open_issues": 173,
+                "open_issues": 178,
                 "owner": "stenciljs",
                 "repo": "core",
                 "stars": 13155,
@@ -3899,11 +3899,11 @@
                 "id": 34526884,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:10:48Z",
-                "open_issues": 1158,
+                "last_commit": "2026-11-29T03:33:37Z",
+                "open_issues": 1156,
                 "owner": "ant-design",
                 "repo": "ant-design",
-                "stars": 100401,
+                "stars": 100418,
                 "topics": [
                   "ant-design",
                   "antd",
@@ -3928,11 +3928,11 @@
                 "id": 23083156,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:15:30Z",
-                "open_issues": 1509,
+                "last_commit": "2026-11-29T00:36:24Z",
+                "open_issues": 1514,
                 "owner": "mui",
                 "repo": "material-ui",
-                "stars": 99406,
+                "stars": 99414,
                 "topics": [
                   "design-system",
                   "material-design",
@@ -3955,11 +3955,11 @@
                 "id": 202890778,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T14:20:21Z",
+                "last_commit": "2026-11-29T02:22:20Z",
                 "open_issues": 17,
                 "owner": "chakra-ui",
                 "repo": "chakra-ui",
-                "stars": 40752,
+                "stars": 40756,
                 "topics": [
                   "a11y",
                   "accessible",
@@ -3993,11 +3993,11 @@
                 "id": 327628682,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:04:10Z",
-                "open_issues": 52,
+                "last_commit": "2026-11-28T14:49:20Z",
+                "open_issues": 48,
                 "owner": "mantinedev",
                 "repo": "mantine",
-                "stars": 32032,
+                "stars": 32033,
                 "topics": [
                   "dark-mode",
                   "dark-theme",
@@ -4021,11 +4021,11 @@
                 "id": 360522116,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T04:54:12Z",
-                "open_issues": 12,
+                "last_commit": "2026-11-28T22:30:32Z",
+                "open_issues": 14,
                 "owner": "heroui-inc",
                 "repo": "heroui",
-                "stars": 31333,
+                "stars": 31337,
                 "topics": [
                   "component-library",
                   "components",
@@ -4051,7 +4051,7 @@
                 "open_issues": 5,
                 "owner": "magicuidesign",
                 "repo": "magicui",
-                "stars": 23631,
+                "stars": 23653,
                 "topics": [
                   "components",
                   "framer-motion",
@@ -4105,7 +4105,7 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:47:43Z",
-                "open_issues": 1023,
+                "open_issues": 1029,
                 "owner": "palantir",
                 "repo": "blueprint",
                 "stars": 22239,
@@ -4138,11 +4138,11 @@
                 "id": 60537144,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:56:16Z",
+                "last_commit": "2026-11-29T02:14:44Z",
                 "open_issues": 809,
                 "owner": "microsoft",
                 "repo": "fluentui",
-                "stars": 20440,
+                "stars": 20438,
                 "topics": [
                   "components",
                   "fluent",
@@ -4166,11 +4166,11 @@
                 "id": 60537144,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:56:16Z",
+                "last_commit": "2026-11-29T02:14:44Z",
                 "open_issues": 809,
                 "owner": "microsoft",
                 "repo": "fluentui",
-                "stars": 20440,
+                "stars": 20438,
                 "topics": [
                   "components",
                   "fluent",
@@ -4198,7 +4198,7 @@
                 "open_issues": 307,
                 "owner": "radix-ui",
                 "repo": "primitives",
-                "stars": 19617,
+                "stars": 19639,
                 "topics": [
                   "accessibility",
                   "colors",
@@ -4229,7 +4229,7 @@
                 "open_issues": 396,
                 "owner": "alibaba",
                 "repo": "ice",
-                "stars": 18599,
+                "stars": 18598,
                 "topics": [
                   "framework",
                   "icejs",
@@ -4261,10 +4261,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T01:14:45Z",
-                "open_issues": 695,
+                "open_issues": 700,
                 "owner": "adobe",
                 "repo": "react-spectrum",
-                "stars": 16075,
+                "stars": 16081,
                 "topics": [
                   "accessibility",
                   "design-systems",
@@ -4292,7 +4292,7 @@
                 "open_issues": 89,
                 "owner": "tamagui",
                 "repo": "tamagui",
-                "stars": 14319,
+                "stars": 14321,
                 "topics": [
                   "atomic-css",
                   "css-in-js",
@@ -4359,7 +4359,7 @@
                 "open_issues": 79,
                 "owner": "segmentio",
                 "repo": "evergreen",
-                "stars": 12427,
+                "stars": 12426,
                 "topics": [
                   "component-library",
                   "design-systems",
@@ -4446,7 +4446,7 @@
                 "open_issues": 32,
                 "owner": "gabrielbull",
                 "repo": "react-desktop",
-                "stars": 9469,
+                "stars": 9470,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -4493,7 +4493,7 @@
                 "open_issues": 259,
                 "owner": "rsuite",
                 "repo": "rsuite",
-                "stars": 8696,
+                "stars": 8697,
                 "topics": [
                   "awesome-react-stuff",
                   "react",
@@ -4519,11 +4519,11 @@
                 "id": 104133653,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-28T04:07:32Z",
-                "open_issues": 63,
+                "last_commit": "2026-11-29T03:47:10Z",
+                "open_issues": 64,
                 "owner": "ariakit",
                 "repo": "ariakit",
-                "stars": 8650,
+                "stars": 8658,
                 "topics": [
                   "a11y",
                   "accessibility",
@@ -4611,7 +4611,7 @@
                 "open_issues": 320,
                 "owner": "primefaces",
                 "repo": "primereact",
-                "stars": 8312,
+                "stars": 8311,
                 "topics": [
                   "bootstrap",
                   "bootstrap-table",
@@ -4690,7 +4690,7 @@
                 "open_issues": 10,
                 "owner": "arwes",
                 "repo": "arwes",
-                "stars": 7578,
+                "stars": 7579,
                 "topics": [
                   "arwes",
                   "cyberprep",
@@ -4724,7 +4724,7 @@
                 "open_issues": 10,
                 "owner": "arwes",
                 "repo": "arwes",
-                "stars": 7578,
+                "stars": 7579,
                 "topics": [
                   "arwes",
                   "cyberprep",
@@ -4754,11 +4754,11 @@
                 "id": 657119460,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:25:05Z",
-                "open_issues": 168,
+                "last_commit": "2026-11-28T23:53:33Z",
+                "open_issues": 171,
                 "owner": "unovue",
                 "repo": "reka-ui",
-                "stars": 6978,
+                "stars": 6979,
                 "topics": [
                   "accessibility",
                   "accessible",
@@ -4796,7 +4796,7 @@
                 "open_issues": 46,
                 "owner": "Shopify",
                 "repo": "polaris-react-archive",
-                "stars": 6143,
+                "stars": 6142,
                 "topics": [
                   "component-library",
                   "design-system",
@@ -4849,7 +4849,7 @@
                 "open_issues": 383,
                 "owner": "arco-design",
                 "repo": "arco-design",
-                "stars": 5779,
+                "stars": 5777,
                 "topics": [
                   "arco-design",
                   "component-library",
@@ -4878,7 +4878,7 @@
                 "open_issues": 61,
                 "owner": "system-ui",
                 "repo": "theme-ui",
-                "stars": 5412,
+                "stars": 5413,
                 "topics": [
                   "color",
                   "design",
@@ -4908,11 +4908,11 @@
                 "id": 138132664,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T22:28:02Z",
-                "open_issues": 266,
+                "last_commit": "2026-11-28T22:47:07Z",
+                "open_issues": 265,
                 "owner": "alibaba-fusion",
                 "repo": "next",
-                "stars": 4680,
+                "stars": 4679,
                 "topics": [
                   "component",
                   "design-system",
@@ -5023,7 +5023,7 @@
                 "open_issues": 12,
                 "owner": "pinterest",
                 "repo": "gestalt",
-                "stars": 4388,
+                "stars": 4389,
                 "topics": [
                   "design-system",
                   "javascript",
@@ -5045,10 +5045,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-16T10:15:56Z",
-                "open_issues": 31,
+                "open_issues": 32,
                 "owner": "keenthemes",
                 "repo": "reui",
-                "stars": 4335,
+                "stars": 4353,
                 "topics": [
                   "base-ui",
                   "component-library",
@@ -5106,10 +5106,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T02:19:16Z",
-                "open_issues": 148,
+                "open_issues": 149,
                 "owner": "primer",
                 "repo": "react",
-                "stars": 3945,
+                "stars": 3943,
                 "topics": [
                   "component-library",
                   "design-system",
@@ -5131,11 +5131,11 @@
                 "id": 840979384,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:00:59Z",
+                "last_commit": "2026-11-28T21:04:58Z",
                 "open_issues": 12,
                 "owner": "ui-layouts",
                 "repo": "uilayouts",
-                "stars": 3885,
+                "stars": 3886,
                 "topics": [
                   "accordion-component",
                   "animated-tabs",
@@ -5177,7 +5177,7 @@
                 "open_issues": 13,
                 "owner": "React95",
                 "repo": "React95",
-                "stars": 3850,
+                "stars": 3849,
                 "topics": [
                   "design-system",
                   "hacktoberfest",
@@ -5202,8 +5202,8 @@
                 "id": 97698189,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:25:49Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-29T00:09:58Z",
+                "open_issues": 15,
                 "owner": "JetBrains",
                 "repo": "ring-ui",
                 "stars": 3794,
@@ -5231,7 +5231,7 @@
                 "open_issues": 27,
                 "owner": "tremorlabs",
                 "repo": "tremor",
-                "stars": 3743,
+                "stars": 3744,
                 "topics": [
                   "components",
                   "dashboard",
@@ -5806,11 +5806,11 @@
                 "id": 293631918,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:13:38Z",
+                "last_commit": "2026-11-28T18:24:07Z",
                 "open_issues": 4,
                 "owner": "AgnosticUI",
                 "repo": "agnosticui",
-                "stars": 831,
+                "stars": 832,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -6008,7 +6008,7 @@
                 "open_issues": 24,
                 "owner": "Skyscanner",
                 "repo": "backpack",
-                "stars": 542,
+                "stars": 541,
                 "topics": [
                   "backpack",
                   "component-library",
@@ -6053,11 +6053,11 @@
                 "id": 47776025,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:08:17Z",
-                "open_issues": 37,
+                "last_commit": "2026-11-29T03:08:17Z",
+                "open_issues": 39,
                 "owner": "instructure",
                 "repo": "instructure-ui",
-                "stars": 486,
+                "stars": 487,
                 "topics": [
                   "accessibility",
                   "design-system",
@@ -6131,7 +6131,7 @@
                 "open_issues": 130,
                 "owner": "microsoft",
                 "repo": "fluent-ui-react",
-                "stars": 429,
+                "stars": 428,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -6285,7 +6285,7 @@
                 "open_issues": 0,
                 "owner": "nikhils4",
                 "repo": "ui-beats",
-                "stars": 235,
+                "stars": 236,
                 "topics": [
                   "accessibility",
                   "animation",
@@ -6885,8 +6885,8 @@
                 "id": 975765002,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T03:13:02Z",
-                "open_issues": 132,
+                "last_commit": "2026-11-29T01:03:05Z",
+                "open_issues": 109,
                 "owner": "allxsmith",
                 "repo": "bestax",
                 "stars": 15,
@@ -7101,6 +7101,48 @@
             },
             {
               "node_type": "item",
+              "title": "ChartslibraryUI",
+              "description": "React chart components for dashboards, one dependency-free TypeScript file each, installed with the shadcn CLI.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React charts for the dashboards you're actually building. 26 free MIT chart components, one file each, no chart library underneath. Install with the shadcn CLI.",
+                "homepage": "https://chartslibraryui.com",
+                "id": 1475462970,
+                "language": "TypeScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-28T14:50:41Z",
+                "open_issues": 0,
+                "owner": "chartslibraryui",
+                "repo": "chartslibraryui",
+                "stars": 0,
+                "topics": [
+                  "accessibility",
+                  "analytics",
+                  "chart-components",
+                  "charts",
+                  "components",
+                  "dark-mode",
+                  "dashboard",
+                  "data-visualization",
+                  "finance",
+                  "kpi",
+                  "nextjs",
+                  "react",
+                  "react-charts",
+                  "saas",
+                  "shadcn",
+                  "shadcn-registry",
+                  "shadcn-ui",
+                  "svg",
+                  "typescript",
+                  "ui-components"
+                ]
+              },
+              "first_seen": "2026-11-29T03:55:03.214Z"
+            },
+            {
+              "node_type": "item",
               "title": "design-blocks",
               "description": "React implementation for Froala Design Blocks.",
               "children": [],
@@ -7196,7 +7238,7 @@
                 "open_issues": 2973,
                 "owner": "ElemeFE",
                 "repo": "element",
-                "stars": 53960,
+                "stars": 53959,
                 "topics": [
                   "components",
                   "element-ui",
@@ -7221,11 +7263,11 @@
                 "id": 67962648,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:57:51Z",
-                "open_issues": 330,
+                "last_commit": "2026-11-28T21:51:52Z",
+                "open_issues": 331,
                 "owner": "vuetifyjs",
                 "repo": "vuetify",
-                "stars": 41045,
+                "stars": 41046,
                 "topics": [
                   "javascript",
                   "material",
@@ -7262,11 +7304,11 @@
                 "id": 281319253,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T03:48:29Z",
-                "open_issues": 1194,
+                "last_commit": "2026-11-28T09:08:21Z",
+                "open_issues": 1192,
                 "owner": "element-plus",
                 "repo": "element-plus",
-                "stars": 27882,
+                "stars": 27884,
                 "topics": [
                   "component-library",
                   "element-plus",
@@ -7294,7 +7336,7 @@
                 "open_issues": 52,
                 "owner": "quasarframework",
                 "repo": "quasar",
-                "stars": 27196,
+                "stars": 27197,
                 "topics": [
                   "android",
                   "browser-extension",
@@ -7335,7 +7377,7 @@
                 "open_issues": 1237,
                 "owner": "iview",
                 "repo": "iview",
-                "stars": 23735,
+                "stars": 23734,
                 "topics": [
                   "components",
                   "css",
@@ -7367,7 +7409,7 @@
                 "open_issues": 122,
                 "owner": "vueComponent",
                 "repo": "ant-design-vue",
-                "stars": 21731,
+                "stars": 21732,
                 "topics": [
                   "ant",
                   "ant-design",
@@ -7404,7 +7446,7 @@
                 "open_issues": 718,
                 "owner": "tusen-ai",
                 "repo": "naive-ui",
-                "stars": 18621,
+                "stars": 18622,
                 "topics": [
                   "component-library",
                   "ui-components",
@@ -7494,7 +7536,7 @@
                 "open_issues": 78,
                 "owner": "buefy",
                 "repo": "buefy",
-                "stars": 9506,
+                "stars": 9507,
                 "topics": [
                   "bulma",
                   "components",
@@ -7545,11 +7587,11 @@
                 "id": 657119460,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:25:05Z",
-                "open_issues": 168,
+                "last_commit": "2026-11-28T23:53:33Z",
+                "open_issues": 171,
                 "owner": "unovue",
                 "repo": "reka-ui",
-                "stars": 6978,
+                "stars": 6979,
                 "topics": [
                   "accessibility",
                   "accessible",
@@ -7864,7 +7906,7 @@
                 "open_issues": 16,
                 "owner": "ecomfe",
                 "repo": "veui",
-                "stars": 1061,
+                "stars": 1060,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -7940,8 +7982,8 @@
                 "id": 83400754,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T10:48:55Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-28T09:49:45Z",
+                "open_issues": 9,
                 "owner": "wxsms",
                 "repo": "uiv",
                 "stars": 937,
@@ -8102,7 +8144,7 @@
                 "open_issues": 1,
                 "owner": "FightingDesign",
                 "repo": "fighting-design",
-                "stars": 555,
+                "stars": 554,
                 "topics": [
                   "componets",
                   "css3",
@@ -8574,10 +8616,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T10:09:15Z",
-                "open_issues": 1413,
+                "open_issues": 1414,
                 "owner": "angular",
                 "repo": "components",
-                "stars": 25049,
+                "stars": 25051,
                 "topics": [
                   "angular",
                   "angular-components",
@@ -8603,7 +8645,7 @@
                 "open_issues": 1185,
                 "owner": "primefaces",
                 "repo": "primeng",
-                "stars": 12486,
+                "stars": 12485,
                 "topics": [
                   "angular",
                   "charts",
@@ -8630,10 +8672,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T08:46:41Z",
-                "open_issues": 781,
+                "open_issues": 780,
                 "owner": "NG-ZORRO",
                 "repo": "ng-zorro-antd",
-                "stars": 9196,
+                "stars": 9197,
                 "topics": [
                   "angular",
                   "angular-components",
@@ -8711,7 +8753,7 @@
                 "open_issues": 2,
                 "owner": "vmware-archive",
                 "repo": "clarity",
-                "stars": 6380,
+                "stars": 6379,
                 "topics": [
                   "accessibility",
                   "accessible-components",
@@ -9090,10 +9132,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T08:19:49Z",
-                "open_issues": 1751,
+                "open_issues": 1755,
                 "owner": "shadcn-ui",
                 "repo": "ui",
-                "stars": 129280,
+                "stars": 129377,
                 "topics": [
                   "ai",
                   "base-ui",
@@ -9129,10 +9171,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T11:22:26Z",
-                "open_issues": 116,
+                "open_issues": 117,
                 "owner": "tailwindlabs",
                 "repo": "tailwindcss",
-                "stars": 98857,
+                "stars": 98902,
                 "topics": [
                   "css",
                   "css-framework",
@@ -9161,7 +9203,7 @@
                 "open_issues": 69,
                 "owner": "saadeghi",
                 "repo": "daisyui",
-                "stars": 43032,
+                "stars": 43048,
                 "topics": [
                   "component",
                   "component-library",
@@ -9200,10 +9242,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-04-13T16:12:31Z",
-                "open_issues": 127,
+                "open_issues": 128,
                 "owner": "tailwindlabs",
                 "repo": "headlessui",
-                "stars": 28854,
+                "stars": 28853,
                 "topics": [
                   "a11y",
                   "accessibility",
@@ -9233,7 +9275,7 @@
                 "open_issues": 107,
                 "owner": "mdbootstrap",
                 "repo": "TW-Elements",
-                "stars": 13192,
+                "stars": 13190,
                 "topics": [
                   "css",
                   "dashboard-templates",
@@ -9306,7 +9348,7 @@
                 "open_issues": 11,
                 "owner": "MarsX-dev",
                 "repo": "floatui",
-                "stars": 3590,
+                "stars": 3589,
                 "topics": [
                   "design-systems",
                   "nextjs",
@@ -9338,7 +9380,7 @@
                 "open_issues": 6,
                 "owner": "CommandCodeAI",
                 "repo": "langui",
-                "stars": 3144,
+                "stars": 3143,
                 "topics": [
                   "chat-ui",
                   "chatgpt",
@@ -9369,7 +9411,7 @@
                 "open_issues": 17,
                 "owner": "themeselection",
                 "repo": "flyonui",
-                "stars": 2545,
+                "stars": 2547,
                 "topics": [
                   "component-library",
                   "components",
@@ -9443,7 +9485,7 @@
                 "open_issues": 7,
                 "owner": "shadcnstudio",
                 "repo": "shadcn-studio",
-                "stars": 2008,
+                "stars": 2010,
                 "topics": [
                   "component",
                   "components-library",
@@ -9515,7 +9557,7 @@
                 "open_issues": 4,
                 "owner": "sailboatui",
                 "repo": "sailboatui",
-                "stars": 1349,
+                "stars": 1348,
                 "topics": [
                   "css",
                   "html",
@@ -9544,7 +9586,7 @@
                 "open_issues": 2,
                 "owner": "Equal-UI",
                 "repo": "Equal",
-                "stars": 1254,
+                "stars": 1255,
                 "topics": [
                   "contributions-welcome",
                   "css",
@@ -9612,7 +9654,7 @@
                 "open_issues": 2,
                 "owner": "shadcnspace",
                 "repo": "shadcnspace",
-                "stars": 851,
+                "stars": 856,
                 "topics": [
                   "base-ui",
                   "component",
@@ -9654,7 +9696,7 @@
                 "open_issues": 1,
                 "owner": "codedthemes",
                 "repo": "uiable",
-                "stars": 156,
+                "stars": 157,
                 "topics": [
                   "base-ui",
                   "components",
@@ -9716,6 +9758,40 @@
                 ]
               },
               "first_seen": "2026-09-06T01:18:40.806Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Klar",
+              "description": "110 React chart components in plain SVG with light and dark themes, installable with npm or the shadcn CLI.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Hand-drawn React charts in plain SVG. 110 charts, no chart library, light and dark. Install with npm, shadcn or your AI assistant (MCP).",
+                "homepage": "https://klar.run",
+                "id": 1475635735,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-11-28T21:27:39Z",
+                "open_issues": 0,
+                "owner": "klar-run",
+                "repo": "klar",
+                "stars": 2,
+                "topics": [
+                  "charts",
+                  "dashboard",
+                  "data-visualization",
+                  "dataviz",
+                  "mcp",
+                  "mcp-server",
+                  "react",
+                  "react-charts",
+                  "shadcn",
+                  "svg",
+                  "tailwindcss",
+                  "typescript"
+                ]
+              },
+              "first_seen": "2026-11-29T03:55:03.214Z"
             },
             {
               "node_type": "item",
@@ -9893,7 +9969,7 @@
                 "open_issues": 36,
                 "owner": "huntabyte",
                 "repo": "bits-ui",
-                "stars": 3684,
+                "stars": 3686,
                 "topics": [
                   "component-library",
                   "components",
@@ -9996,11 +10072,11 @@
                 "id": 54173593,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:55:57Z",
-                "open_issues": 1872,
+                "last_commit": "2026-11-29T01:49:54Z",
+                "open_issues": 1870,
                 "owner": "storybookjs",
                 "repo": "storybook",
-                "stars": 91747,
+                "stars": 91762,
                 "topics": [
                   "angular",
                   "components",
@@ -10042,7 +10118,7 @@
                 "open_issues": 22,
                 "owner": "handsontable",
                 "repo": "handsontable",
-                "stars": 22083,
+                "stars": 22081,
                 "topics": [
                   "angular-datagrid",
                   "angular-table",
@@ -10083,7 +10159,7 @@
                 "open_issues": 15,
                 "owner": "OnsenUI",
                 "repo": "OnsenUI",
-                "stars": 8851,
+                "stars": 8850,
                 "topics": [
                   "android",
                   "angular",
@@ -10116,11 +10192,11 @@
                 "id": 557759254,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T05:18:54Z",
+                "last_commit": "2026-11-28T22:31:23Z",
                 "open_issues": 2,
                 "owner": "chakra-ui",
                 "repo": "ark",
-                "stars": 5489,
+                "stars": 5490,
                 "topics": [
                   "components",
                   "design-system",
@@ -10148,11 +10224,11 @@
                 "id": 383777434,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:05:29Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-28T13:02:38Z",
+                "open_issues": 23,
                 "owner": "chakra-ui",
                 "repo": "zag",
-                "stars": 5296,
+                "stars": 5295,
                 "topics": [
                   "a11y",
                   "accessibility",
@@ -10224,7 +10300,7 @@
                 "open_issues": 0,
                 "owner": "Simon-He95",
                 "repo": "markstream-vue",
-                "stars": 3062,
+                "stars": 3063,
                 "topics": [
                   "ai",
                   "ai-chat",
@@ -10315,11 +10391,11 @@
                 "id": 2126244,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T06:55:29Z",
-                "open_issues": 245,
+                "last_commit": "2026-11-29T01:12:27Z",
+                "open_issues": 227,
                 "owner": "twbs",
                 "repo": "bootstrap",
-                "stars": 175115,
+                "stars": 175117,
                 "topics": [
                   "bootstrap",
                   "css",
@@ -10348,7 +10424,7 @@
                 "open_issues": 524,
                 "owner": "jgthms",
                 "repo": "bulma",
-                "stars": 50029,
+                "stars": 50027,
                 "topics": [
                   "css",
                   "css-framework",
@@ -10375,7 +10451,7 @@
                 "open_issues": 524,
                 "owner": "jgthms",
                 "repo": "bulma",
-                "stars": 50029,
+                "stars": 50027,
                 "topics": [
                   "css",
                   "css-framework",
@@ -10398,11 +10474,11 @@
                 "id": 119811010,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:55:00Z",
-                "open_issues": 79,
+                "last_commit": "2026-11-28T15:24:28Z",
+                "open_issues": 78,
                 "owner": "tabler",
                 "repo": "tabler",
-                "stars": 42143,
+                "stars": 42148,
                 "topics": [
                   "admin-dashboard",
                   "adminpanel",
@@ -10444,7 +10520,7 @@
                 "open_issues": 46,
                 "owner": "layui",
                 "repo": "layui",
-                "stars": 30596,
+                "stars": 30595,
                 "topics": [
                   "component-library",
                   "css",
@@ -10473,7 +10549,7 @@
                 "open_issues": 64,
                 "owner": "Tencent",
                 "repo": "weui",
-                "stars": 27449,
+                "stars": 27448,
                 "topics": [
                   "mobile-web",
                   "style",
@@ -10572,7 +10648,7 @@
                 "open_issues": 0,
                 "owner": "material-components",
                 "repo": "material-components-web",
-                "stars": 17022,
+                "stars": 17023,
                 "topics": [
                   "css",
                   "javascript",
@@ -10599,7 +10675,7 @@
                 "open_issues": 124,
                 "owner": "picocss",
                 "repo": "pico",
-                "stars": 16805,
+                "stars": 16803,
                 "topics": [
                   "css",
                   "css-framework",
@@ -10633,7 +10709,7 @@
                 "open_issues": 105,
                 "owner": "shoelace-style",
                 "repo": "shoelace",
-                "stars": 13815,
+                "stars": 13814,
                 "topics": [
                   "css",
                   "designsystem",
@@ -10662,7 +10738,7 @@
                 "open_issues": 193,
                 "owner": "picturepan2",
                 "repo": "spectre",
-                "stars": 11303,
+                "stars": 11302,
                 "topics": [
                   "css",
                   "css-framework",
@@ -10692,7 +10768,7 @@
                 "open_issues": 81,
                 "owner": "connors",
                 "repo": "photon",
-                "stars": 10111,
+                "stars": 10112,
                 "topics": [
                   "css",
                   "electron",
@@ -10830,7 +10906,7 @@
                 "open_issues": 37,
                 "owner": "papercss",
                 "repo": "papercss",
-                "stars": 4199,
+                "stars": 4198,
                 "topics": [
                   "css",
                   "html",
@@ -10939,7 +11015,7 @@
                 "open_issues": 5,
                 "owner": "ajusa",
                 "repo": "lit",
-                "stars": 2014,
+                "stars": 2013,
                 "topics": [
                   "css",
                   "css-framework",
@@ -11085,8 +11161,8 @@
                 "id": 1463004804,
                 "language": "HTML",
                 "license": "MIT",
-                "last_commit": "2026-11-23T12:21:12Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T13:39:24Z",
+                "open_issues": 0,
                 "owner": "VladislavKorzh",
                 "repo": "trayui",
                 "stars": 7,
@@ -11204,8 +11280,8 @@
                 "id": 79114815,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T12:41:12Z",
-                "open_issues": 115,
+                "last_commit": "2026-11-28T09:32:29Z",
+                "open_issues": 132,
                 "owner": "VKCOM",
                 "repo": "VKUI",
                 "stars": 1169,
@@ -11394,7 +11470,7 @@
                 "open_issues": 161,
                 "owner": "react-native-elements",
                 "repo": "react-native-elements",
-                "stars": 25870,
+                "stars": 25871,
                 "topics": [
                   "android",
                   "cross-platform",
@@ -11425,7 +11501,7 @@
                 "open_issues": 377,
                 "owner": "GeekyAnts",
                 "repo": "NativeBase",
-                "stars": 20361,
+                "stars": 20362,
                 "topics": [
                   "android",
                   "hacktoberfest",
@@ -11453,10 +11529,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T22:10:02Z",
-                "open_issues": 482,
+                "open_issues": 480,
                 "owner": "callstack",
                 "repo": "react-native-paper",
-                "stars": 14502,
+                "stars": 14503,
                 "topics": [
                   "hacktoberfest",
                   "material-design",
@@ -11482,7 +11558,7 @@
                 "open_issues": 89,
                 "owner": "tamagui",
                 "repo": "tamagui",
-                "stars": 14319,
+                "stars": 14321,
                 "topics": [
                   "atomic-css",
                   "css-in-js",
@@ -11516,7 +11592,7 @@
                 "open_issues": 15,
                 "owner": "akveo",
                 "repo": "react-native-ui-kitten",
-                "stars": 10667,
+                "stars": 10668,
                 "topics": [
                   "design-system",
                   "eva-design-system",
@@ -12057,10 +12133,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T02:57:07Z",
-                "open_issues": 252,
+                "open_issues": 253,
                 "owner": "youzan",
                 "repo": "vant",
-                "stars": 24428,
+                "stars": 24427,
                 "topics": [
                   "components",
                   "mobile",
@@ -12122,7 +12198,7 @@
                 "open_issues": 289,
                 "owner": "ElemeFE",
                 "repo": "mint-ui",
-                "stars": 16415,
+                "stars": 16416,
                 "topics": [
                   "component",
                   "mobile",
@@ -12434,7 +12510,7 @@
                 "open_issues": 174,
                 "owner": "youzan",
                 "repo": "vant-weapp",
-                "stars": 18490,
+                "stars": 18492,
                 "topics": [
                   "miniprogram",
                   "ui",
@@ -12461,7 +12537,7 @@
                 "open_issues": 64,
                 "owner": "Tencent",
                 "repo": "weui-wxss",
-                "stars": 15279,
+                "stars": 15278,
                 "topics": [
                   "weui",
                   "wxss"
@@ -12485,7 +12561,7 @@
                 "open_issues": 64,
                 "owner": "Tencent",
                 "repo": "weui-wxss",
-                "stars": 15279,
+                "stars": 15278,
                 "topics": [
                   "weui",
                   "wxss"
@@ -12733,7 +12809,7 @@
                 "open_issues": 64,
                 "owner": "Tencent",
                 "repo": "weui",
-                "stars": 27449,
+                "stars": 27448,
                 "topics": [
                   "mobile-web",
                   "style",
@@ -12814,7 +12890,7 @@
                 "open_issues": 61,
                 "owner": "ant-design",
                 "repo": "ant-design-pro",
-                "stars": 38994,
+                "stars": 38995,
                 "topics": [
                   "admin",
                   "ant-design",
@@ -12842,7 +12918,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T16:47:58Z",
-                "open_issues": 67,
+                "open_issues": 69,
                 "owner": "marmelab",
                 "repo": "react-admin",
                 "stars": 27007,
@@ -12935,7 +13011,7 @@
                 "open_issues": 2,
                 "owner": "coreui",
                 "repo": "coreui-free-react-admin-template",
-                "stars": 4971,
+                "stars": 4973,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -13056,7 +13132,7 @@
                 "id": 87954402,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T07:41:49Z",
+                "last_commit": "2026-11-28T07:09:12Z",
                 "open_issues": 8,
                 "owner": "MuYunyun",
                 "repo": "reactSPA",
@@ -13248,7 +13324,7 @@
                 "id": 1380485309,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:00:30Z",
+                "last_commit": "2026-11-28T08:49:36Z",
                 "open_issues": 4,
                 "owner": "7ovr",
                 "repo": "shadcn-vite-starter",
@@ -13367,7 +13443,7 @@
                 "open_issues": 1400,
                 "owner": "PanJiaChen",
                 "repo": "vue-element-admin",
-                "stars": 90079,
+                "stars": 90081,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -13408,7 +13484,7 @@
                 "open_issues": 2,
                 "owner": "pure-admin",
                 "repo": "vue-pure-admin",
-                "stars": 20791,
+                "stars": 20790,
                 "topics": [
                   "admin",
                   "element-plus",
@@ -13438,7 +13514,7 @@
                 "open_issues": 18,
                 "owner": "zxwk1998",
                 "repo": "vue-admin-better",
-                "stars": 18935,
+                "stars": 18936,
                 "topics": [
                   "admin-dashboard",
                   "admin-template",
@@ -13480,7 +13556,7 @@
                 "open_issues": 610,
                 "owner": "iview",
                 "repo": "iview-admin",
-                "stars": 16314,
+                "stars": 16312,
                 "topics": [
                   "admin",
                   "admin-template",
@@ -14022,7 +14098,7 @@
                 "open_issues": 2,
                 "owner": "openfext",
                 "repo": "vue-admin-next",
-                "stars": 129,
+                "stars": 128,
                 "topics": [
                   "admin",
                   "admin-boilerplate",
@@ -14093,7 +14169,7 @@
                 "open_issues": 496,
                 "owner": "akveo",
                 "repo": "ngx-admin",
-                "stars": 25660,
+                "stars": 25659,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -14135,7 +14211,7 @@
                 "open_issues": 258,
                 "owner": "akveo",
                 "repo": "blur-admin",
-                "stars": 11270,
+                "stars": 11268,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -14163,7 +14239,7 @@
                 "open_issues": 43,
                 "owner": "invertase",
                 "repo": "rdash-angular",
-                "stars": 4635,
+                "stars": 4634,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:48.714Z"
@@ -14184,7 +14260,7 @@
                 "open_issues": 37,
                 "owner": "ng-alain",
                 "repo": "ng-alain",
-                "stars": 4531,
+                "stars": 4530,
                 "topics": [
                   "angular",
                   "angular-applications",
@@ -14311,11 +14387,11 @@
                 "id": 2126244,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T06:55:29Z",
-                "open_issues": 245,
+                "last_commit": "2026-11-29T01:12:27Z",
+                "open_issues": 227,
                 "owner": "twbs",
                 "repo": "bootstrap",
-                "stars": 175115,
+                "stars": 175117,
                 "topics": [
                   "bootstrap",
                   "css",
@@ -14341,10 +14417,10 @@
                 "language": "Astro",
                 "license": "MIT",
                 "last_commit": "2026-11-26T14:12:52Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "ColorlibHQ",
                 "repo": "AdminLTE",
-                "stars": 45714,
+                "stars": 45717,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -14386,7 +14462,7 @@
                 "open_issues": 1,
                 "owner": "ColorlibHQ",
                 "repo": "gentelella",
-                "stars": 21577,
+                "stars": 21578,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -14428,7 +14504,7 @@
                 "open_issues": 123,
                 "owner": "StartBootstrap",
                 "repo": "startbootstrap-sb-admin-2",
-                "stars": 9858,
+                "stars": 9857,
                 "topics": [
                   "bootstrap",
                   "bootstrap-4",
@@ -14819,7 +14895,7 @@
             "open_issues": 323,
             "owner": "FortAwesome",
             "repo": "Font-Awesome",
-            "stars": 77061,
+            "stars": 77063,
             "topics": [
               "css",
               "font",
@@ -14845,10 +14921,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-23T02:18:57Z",
-            "open_issues": 430,
+            "open_issues": 428,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54380,
+            "stars": 54385,
             "topics": [
               "android",
               "icons",
@@ -14873,11 +14949,11 @@
             "id": 270722949,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T15:29:31Z",
-            "open_issues": 280,
+            "last_commit": "2026-11-28T09:52:43Z",
+            "open_issues": 278,
             "owner": "lucide-icons",
             "repo": "lucide",
-            "stars": 26050,
+            "stars": 26070,
             "topics": [
               "feather-icons",
               "figma",
@@ -14909,7 +14985,7 @@
             "open_issues": 506,
             "owner": "feathericons",
             "repo": "feather",
-            "stars": 26047,
+            "stars": 26049,
             "topics": [
               "icons",
               "javascript",
@@ -14934,7 +15010,7 @@
             "open_issues": 6,
             "owner": "tailwindlabs",
             "repo": "heroicons",
-            "stars": 23927,
+            "stars": 23930,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:48.714Z"
@@ -14952,10 +15028,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-27T23:28:11Z",
-            "open_issues": 99,
+            "open_issues": 101,
             "owner": "tabler",
             "repo": "tabler-icons",
-            "stars": 22857,
+            "stars": 22873,
             "topics": [
               "bootstrap-icons",
               "components",
@@ -14988,10 +15064,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-19T20:47:07Z",
-            "open_issues": 91,
+            "open_issues": 92,
             "owner": "ionic-team",
             "repo": "ionicons",
-            "stars": 18273,
+            "stars": 18272,
             "topics": [
               "icon-pack",
               "icons",
@@ -15017,7 +15093,7 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-10-23T20:03:47Z",
-            "open_issues": 245,
+            "open_issues": 244,
             "owner": "react-icons",
             "repo": "react-icons",
             "stars": 12701,
@@ -15071,7 +15147,7 @@
             "open_issues": 159,
             "owner": "iconoir-icons",
             "repo": "iconoir",
-            "stars": 4702,
+            "stars": 4704,
             "topics": [
               "css",
               "figma",
@@ -15113,7 +15189,7 @@
             "open_issues": 1,
             "owner": "Aniket-508",
             "repo": "heroicons-animated",
-            "stars": 209,
+            "stars": 210,
             "topics": [
               "animated-icons",
               "heroicons",
@@ -15140,7 +15216,7 @@
             "open_issues": 5,
             "owner": "LeulAria",
             "repo": "Aria-Icons",
-            "stars": 111,
+            "stars": 112,
             "topics": []
           },
           "first_seen": "2026-10-23T01:53:15.105Z"
@@ -15169,7 +15245,7 @@
                 "open_issues": 57,
                 "owner": "jnsahaj",
                 "repo": "tweakcn",
-                "stars": 10581,
+                "stars": 10588,
                 "topics": [
                   "shadcn",
                   "shadcn-theme",
@@ -15218,7 +15294,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:56:06.621Z",
+    "last_updated": "2026-11-29T03:55:03.214Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect JS Frameworks, Web components library and Admin Template.",
@@ -15226,11 +15302,11 @@
       "id": 113474576,
       "language": "Dockerfile",
       "license": "MIT",
-      "last_commit": "2026-11-27T03:07:06Z",
+      "last_commit": "2026-11-28T17:12:28Z",
       "open_issues": 2,
       "owner": "jaywcjlove",
       "repo": "awesome-uikit",
-      "stars": 1633,
+      "stars": 1632,
       "topics": [
         "angular",
         "angular-components",
@@ -15254,7 +15330,7 @@
         "vue-components"
       ]
     },
-    "original_repository_sha": "37f674ab98f4135d730c929157156596aca795a9",
+    "original_repository_sha": "b5a8dc7e8a72e4967509762415d758c2f5f3ad45",
     "enhanced_repository": "enhansome/enhansome-uikit",
     "enhanced_repository_description": null,
     "title": "Awesome UIKit with stars"
